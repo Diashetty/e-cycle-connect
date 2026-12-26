@@ -24,5 +24,4 @@ Open `index.html` in any modern web browser. No installation, build step or exte
 ## Prototype limitations
 This is a frontend prototype. The form runs locally in the browser and does not transmit or store submitted data. It does not verify recycler authorisation, access live collection-centre availability, or make pickup bookings. A production implementation would need a backend and a maintained, verified directory of collection partners.
 
-## Suggested repository description
-A student-developed web prototype proposing a digital solution for responsible e-waste disposal, created for the BCS508 Environmental Studies assignment.
+
